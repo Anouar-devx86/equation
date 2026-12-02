@@ -1,5 +1,6 @@
 # equation
 
-Solving equations in C
+Solving equations in C.
 
-First year CS, still learning.
+This is my first code.
+First year CS student, still learning.
